@@ -1,8 +1,8 @@
 # Joshua Herron
 
-Technical implementation and business operations · Atlanta, Georgia
+Client engagement, technology and business operations · Atlanta, Georgia
 
-I’ve built and run the software behind a SaaS startup (Flutter, Firebase, Node.js and Stripe), led a client website migration on my own from requirements through DNS and handoff, built a report approval prototype in React, C# and PostgreSQL, and used statistical process control to study how new users activated in a product. I’m currently an Associate Banker at JPMorgan Chase.
+I’m an Associate Banker at JPMorgan Chase, where client outreach, needs discovery, appointments and referrals are part of the job. Before that I found, pitched and onboarded paying partners for Skincentric, a SaaS startup whose app, Stripe billing and backend I built and ran (Flutter, Firebase, Node.js). I also delivered a website redesign and migration for Nevermore Crisis & Security Advisors on my own, built a report approval prototype in React, C# and PostgreSQL, and used statistical process control to study product activation.
 
 **Portfolio:** [joshua-herron.github.io](https://joshua-herron.github.io/). Four case studies with the evidence behind each project.
 
