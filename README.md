@@ -1,19 +1,23 @@
 # Joshua Herron
 
-Client engagement, technology and business operations · Atlanta, Georgia
+**Client Engagement & Business Operations** · Atlanta, Georgia
 
-I’m an Associate Banker at JPMorgan Chase, where client outreach, needs discovery, appointments and referrals are part of the job. At Skincentric, a student-led SaaS startup whose app, Stripe billing and backend I built and ran (Flutter, Firebase, Node.js), I found, pitched and onboarded paying partners. I also delivered a website redesign and migration for Nevermore Crisis & Security Advisors on my own, built a report approval prototype in React, C# and PostgreSQL, and used statistical process control to study product activation.
+I’m an Associate Banker at JPMorgan Chase. I contact customers, set appointments and follow up on referrals. I also help clients manage their accounts and prepare monthly reports for branch management.
 
-**Portfolio:** [joshua-herron.github.io](https://joshua-herron.github.io/). Four case studies with the evidence behind each project.
+At Skincentric, a student-led startup (June 2023 – September 2026), I reached about 300 cold calls a week during active prospecting. I signed paying partners, onboarded their teams and built the app, billing and reporting behind the program.
 
-## Code samples
+I independently redesigned and migrated the website for Nevermore Crisis & Security Advisors (August 2025 – January 2026). At Kennesaw State, I used actual product data to study where new users stopped before getting a skincare plan.
+
+[Portfolio and case studies](https://joshua-herron.github.io/) · [Experience](https://joshua-herron.github.io/experience/) · [Contact](https://joshua-herron.github.io/contact/)
+
+## Technical demonstrations
 
 | Repository | What it does | Stack |
 |---|---|---|
-| [migration-readiness-checks](https://github.com/joshua-herron/migration-readiness-checks) | Checks a website migration plan before launch: redirect chains and cycles, missing destinations, sitemap errors and old URLs nobody decided on | Node.js |
-| [partner-onboarding-workflow](https://github.com/joshua-herron/partner-onboarding-workflow) | Replays partner enrollment and subscription events, keeps paid access ahead of sponsored passes and counts each member once | Node.js |
-| [activation-analysis](https://github.com/joshua-herron/activation-analysis) | Cohort activation analysis with eligibility windows, Wilson intervals and a reason for every non-activation | Python, SQLite |
+| [migration-readiness-checks](https://github.com/joshua-herron/migration-readiness-checks) | Flags broken redirects and missing pages before customers follow old links to a migrated site | Node.js |
+| [partner-onboarding-workflow](https://github.com/joshua-herron/partner-onboarding-workflow) | Checks which subscription grants access and prevents duplicate counts in partner reports | Node.js |
+| [activation-analysis](https://github.com/joshua-herron/activation-analysis) | Measures how many users finish onboarding on time and identifies where others stop | Python, SQLite |
 
-Each one rebuilds a problem from one of the portfolio cases using fictional data, runs without third-party packages and includes tests. The client and startup code they relate to isn’t public.
+These examples use fictional data and include tests. Each runs without third-party packages.
 
 Email: j.herron17@outlook.com
